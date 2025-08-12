@@ -1,0 +1,37 @@
+.container{
+    background-color: aqua;
+    width: 500px;
+    height: 400px;
+    text-align: center;
+}
+
+/*min-width:500 means this css will applied after crossing 500 */
+
+
+  /* @media (min-width:500px) {   /* min width means the color blue will be applied after crosing 500 
+    
+    .container{
+    background-color: blue;
+}
+
+}  */
+
+/*max-width:500px means this css will remained applied from 0 to 500 */
+
+/* @media (max-width:500px) {  /*max width means the color blue will remain from 0 to 500 after crossing 500 the default aqua color will be applied
+    
+    .container{
+    background-color:blue;
+}
+
+} */
+
+/* jo hoga 300px ke baad hoga */
+             /* | */               /* or 500px tak rahega  */
+             /* |  */          /* or ye yah samghe ga ke humari width 300 se 500px tak ye wali css show kregi us */
+             /* | */            /* ke baad default color apply hoo jayga.*/
+@media (min-width:300px) and (max-width:500px) {
+    .container{
+        background-color: blue;
+    }
+}
